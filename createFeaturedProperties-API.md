@@ -4,7 +4,8 @@ http://localhost:9000/createFeaturedProperties
 ## **METHOD**
 POST
 
-**## REQUEST PAYLOAD**
+## **REQUEST PAYLOAD**
+
 {
 	"title": "Modern PG",
 	"property_address": "124 Bhoomibazar, Gurgaon, Haryana",
