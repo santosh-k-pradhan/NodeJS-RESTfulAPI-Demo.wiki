@@ -1,10 +1,10 @@
 ## ****URL****
 http://localhost:9000/createProperties
 
-## **METHOD**
+## **METHOD***
 POST
 
-## **REQUEST PAYLOAD**
+## **REQUEST PAYLOAD***
 
 {
 	"property_title": "Modern Family Home",
