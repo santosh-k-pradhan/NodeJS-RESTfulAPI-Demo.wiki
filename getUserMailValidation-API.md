@@ -1,23 +1,23 @@
-URL
+## **URL**
 
 http://localhost:9000/getUserMailValidation/ss@ss.sss
 
-HEADER
+**## HEADER**
 
 Content-Type application/json
 
-METHOD
+**## METHOD**
 
 GET
 
-SUCCESS RESPONSE
+## **SUCCESS RESPONSE**
 
 {
     "status": true,
     "desc": "Email Id is already registered. Try with some other emailID"
 }
 
-FAILURE RESPONSE
+**## FAILURE RESPONSE**
 
 {
     "status": false,
